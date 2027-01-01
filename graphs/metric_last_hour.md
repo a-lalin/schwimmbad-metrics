@@ -15,7 +15,7 @@ config:
 ---
 xychart-beta
   title "Stadthallenbad"
-  x-axis ["13:35"]
+  x-axis ["00:00"]
   y-axis "People"
-  line [21]
+  line [0]
 ```
